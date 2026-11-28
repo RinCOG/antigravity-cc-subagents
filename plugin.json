@@ -1,0 +1,12 @@
+{
+  "name": "claude-subagents",
+  "displayName": "Claude Subagents",
+  "description": "Configure and run your separate Claude Code CLI as subagents from Antigravity with a built-in control panel.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the Claude Subagents control panel",
+    "Check if Claude Code CLI is installed and ready",
+    "List my enabled Claude subagent roles"
+  ]
+}
